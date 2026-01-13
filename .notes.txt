@@ -1,1 +1,2 @@
 Learning Git step by step
+Added text from feature-text branch
